@@ -1,4 +1,4 @@
-# LLM-Chat-Bot
+# Basic-Chat-Bot
 
 A lightweight chatbot powered by Google Gemini (via `google-genai`) that can be used through:
 
